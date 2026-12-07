@@ -1,0 +1,2 @@
+# 2B_Kimmayong_Reina_Mae_git_activity
+2B_Kimmayong_Reina_Mae_git_activity
